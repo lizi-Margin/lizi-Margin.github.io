@@ -25,7 +25,7 @@ I enjoy building realistic environments and agent systems using tools like Unrea
 
 - 2025.12 📄 Scalable Pursuit–Evasion Game for Multi-Fixed-Wing UAV via Dynamic Target Assignment & Hierarchical RL, Drones.
 
-- 2025.05 🏆 First Prize at the 18th National College Student Software Innovation Competition (CNY ¥15,000). Vision-driven game AI agent achieving complex strategies without privileged APIs.
+- 2025.05 🏆 First Prize at the 18th National College Student Software Innovation Competition (CNY ¥15,000). [SIRI Agent](https://github.com/lizi-Margin/SIRI/): Vision-driven game AI agent achieving complex strategies without privileged APIs.
 
 - 2025.01 🔬 Research Intern at the Institute of Automation, Chinese Academy of Sciences (CASIA). Worked on imitation learning for multi-agent adversarial scenarios.
 
