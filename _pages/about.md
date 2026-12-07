@@ -19,11 +19,13 @@ I enjoy building realistic environments and agent systems using tools like Unrea
 ---
 # 🔥 News
 
-- 2026.08 — Our [UnrealCV](https://github.com/unrealcv/unrealcv) was selected as a CCF ODTC Class A project.
+- 2026.08 📄 BVR Sim: An Open and High-Throughput Environment for Heterogeneous Air-Combat Reinforcement Learning. [Code](https://github.com/lizi-Margin/bvr_sim)
+
+- 2026.08 🏆 Our [UnrealCV](https://github.com/unrealcv/unrealcv) was selected as a CCF ODTC Class A project.
 
 - 2026.02 📄 Biased random masked attention MAPPO algorithm for zero-shot scale generalization of multi-UAV air combat, Journal of Computational Design and Engineering. [DOI](https://doi.org/10.1093/jcde/qwag014)
 
-- 2025.12 📄 Scalable Pursuit–Evasion Game for Multi-Fixed-Wing UAV via Dynamic Target Assignment & Hierarchical RL, Drones.
+- 2025.12 📄 Scalable Pursuit–Evasion Game for Multi-Fixed-Wing UAV via Dynamic Target Assignment & Hierarchical RL, Drones. [DOI](https://doi.org/10.3390/drones10010005)
 
 - 2025.05 🏆 First Prize at the 18th National College Student Software Innovation Competition (CNY ¥15,000). [SIRI Agent](https://github.com/lizi-Margin/SIRI/): Vision-driven game AI agent achieving complex strategies without privileged APIs.
 
